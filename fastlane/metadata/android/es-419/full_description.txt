@@ -1,0 +1,21 @@
+Dicom Viewer es un visor DICOM nativo y gratuito para archivos de imágenes médicas: justo lo que necesitas para abrir el CD o la memoria USB con tus estudios que te entregaron después de una visita al hospital.
+
+🩻 SOPORTE DICOM REAL
+Soporte directo del formato DICOM, incluidas imágenes comprimidas (JPEG, JPEG Lossless) y sin comprimir, y bucles de cine multicuadro como los cateterismos cardíacos.
+
+📽️ REPRODUCCIÓN CINE
+Reproduce series multicuadro como un video, con velocidad ajustable (5–30 fps), un control deslizante de cuadros y navegación paso a paso.
+
+🎚️ AJUSTES DE VENTANA/NIVEL
+Para imágenes de tomografía: cambia rápidamente entre las ventanas de abdomen, pulmón, hueso y cerebro, recalculadas a partir de los valores de píxel originales mediante Rescale Slope/Intercept.
+
+📚 NAVEGADOR DE SERIES
+Los archivos de la misma serie (Series Instance UID) se agrupan automáticamente, así que una carpeta completa de cortes sueltos aparece como una serie ordenada.
+
+📤 EXPORTAR CUADROS
+Exporta cualquier cuadro como PNG o JPEG y compártelo directamente.
+
+💶 GRATIS
+Sin suscripción ni muro de pago. Hay una opción de propina voluntaria para quien quiera apoyar el proyecto.
+
+Dicom Viewer no envía nada a ningún servidor: todo se queda en tu propio dispositivo.

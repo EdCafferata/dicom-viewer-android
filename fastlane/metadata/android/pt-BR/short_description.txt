@@ -1,0 +1,1 @@
+Visualizador DICOM nativo e gratuito para o CD de exames, com cine e ajustes W/L
