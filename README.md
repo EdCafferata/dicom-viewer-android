@@ -2,7 +2,11 @@
 
 🔒 Laatste security check: 2026-12-05 21:01 CET
 
+[![Get it on Google Play](https://img.shields.io/badge/Google%20Play-live%20🟢-brightgreen)](https://play.google.com/store/apps/details?id=info.cafferata.dicomviewer)
+
 Android port of [Dicom Viewer by The IT Crowd](https://github.com/EdCafferata/DICOM-player), a free native medical DICOM image viewer — series navigator, Window/Level presets, cine playback for multi-frame studies (e.g. cardiac angiography), and frame export.
+
+🟢 **Live on Google Play** since 29 November 2026 (1.1.0, vc5): https://play.google.com/store/apps/details?id=info.cafferata.dicomviewer
 
 Native Kotlin + Jetpack Compose, not a cross-platform framework — the DICOM parser (file meta header, explicit/implicit VR, raw and JPEG/JPEG-Lossless pixel data) is a 1:1 port of the iOS app's own hand-written parser, not a third-party DICOM library.
 
@@ -25,8 +29,7 @@ Native Kotlin + Jetpack Compose, not a cross-platform framework — the DICOM pa
 - Tip jar also opens by itself on every 50th launch, only for people who never tipped, with "don't show again"
 - 12 languages (en, nl, de, fr, es, it, pt, ja, ko, zh-Hans, ru, hi). The strings are generated from the iOS String Catalog: `python3 tools/gen_strings_from_ios.py ../DICOM-player/Resources/Localizable.xcstrings app/src/main/res`
 
-**Not yet ported:**
-- **Tip jar** — the iOS app uses StoreKit 2; Android's equivalent is Google Play Billing, which requires product IDs configured in a Google Play Console listing. No Play Console account exists yet for this app (that's a paid, account-creation step only the account owner can do).
+**Tip jar:** implemented via Google Play Billing (the Android equivalent of the iOS StoreKit 2 flow) — the optional tip jar, its "don't show again" option and the every-50th-launch prompt are wired up (`billing.TipStore`). The app is published on Google Play.
 
 ## Requirements
 
