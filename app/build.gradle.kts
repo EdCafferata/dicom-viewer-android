@@ -70,4 +70,6 @@ dependencies {
     implementation("androidx.fragment:fragment:1.9.0")
 
     debugImplementation("androidx.compose.ui:ui-tooling")
+
+    testImplementation("junit:junit:4.13.2")
 }
