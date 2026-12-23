@@ -1,6 +1,6 @@
 # Dicom Viewer (Android)
 
-🔒 Laatste security check: 2026-12-23 11:23 CET
+🔒 Laatste security check: 2026-12-23 21:03 CET
 
 [![Get it on Google Play](https://img.shields.io/badge/Google%20Play-live%20🟢-brightgreen)](https://play.google.com/store/apps/details?id=info.cafferata.dicomviewer)
 
