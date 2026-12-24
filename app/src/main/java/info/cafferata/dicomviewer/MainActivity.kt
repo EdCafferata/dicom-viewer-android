@@ -66,12 +66,12 @@ import info.cafferata.dicomviewer.ui.screens.ViewerScreen
 import info.cafferata.dicomviewer.ui.theme.DicomViewerTheme
 import info.cafferata.dicomviewer.ui.theme.Med
 import info.cafferata.dicomviewer.util.ThumbCache
+import java.io.File
+import java.io.FileOutputStream
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import java.io.File
-import java.io.FileOutputStream
 
 private const val PREFS = "dicomviewer"
 

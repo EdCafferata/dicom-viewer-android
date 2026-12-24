@@ -2,13 +2,13 @@ package info.cafferata.dicomviewer.parser
 
 import info.cafferata.dicomviewer.model.DicomError
 import info.cafferata.dicomviewer.model.PixelSpacing
+import java.io.ByteArrayOutputStream
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import java.io.ByteArrayOutputStream
 
 class DicomParserTest {
     private fun ByteArrayOutputStream.u16(v: Int) { write(v and 0xFF); write((v shr 8) and 0xFF) }

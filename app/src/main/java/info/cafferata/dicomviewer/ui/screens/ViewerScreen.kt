@@ -79,14 +79,14 @@ import info.cafferata.dicomviewer.model.WlPreset
 import info.cafferata.dicomviewer.ui.theme.Med
 import info.cafferata.dicomviewer.ui.theme.medGlass
 import info.cafferata.dicomviewer.ui.theme.medGlassCircle
-import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.delay
-import kotlinx.coroutines.launch
-import kotlinx.coroutines.withContext
 import java.text.NumberFormat
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.sqrt
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
+import kotlinx.coroutines.withContext
 
 private val invertMatrix = ColorMatrix(
     floatArrayOf(

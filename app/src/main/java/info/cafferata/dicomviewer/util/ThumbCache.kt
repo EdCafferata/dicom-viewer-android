@@ -6,14 +6,14 @@ import android.graphics.BitmapFactory
 import androidx.compose.runtime.mutableStateMapOf
 import info.cafferata.dicomviewer.model.DicomFileInfo
 import info.cafferata.dicomviewer.parser.DicomParser
+import java.io.File
+import java.io.FileOutputStream
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
-import java.io.File
-import java.io.FileOutputStream
 
 /**
  * Thumbnail + frame count per file, made in the background. Parsing a multi-frame study is slow,

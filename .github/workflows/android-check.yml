@@ -17,5 +17,5 @@ jobs:
         with:
           distribution: temurin
           java-version: '21'
-      - run: ./gradlew --no-daemon :app:lintDebug :app:testDebugUnitTest :app:assembleDebug
+      - run: ./gradlew --no-daemon :app:ktlint :app:lintDebug :app:testDebugUnitTest :app:assembleDebug
       - run: .github/scripts/rooktest.sh app/build/outputs/apk/debug/app-debug.apk info.cafferata.dicomviewer
