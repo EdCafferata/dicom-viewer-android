@@ -17,3 +17,41 @@ keystore.properties
 .env
 .env.*
 !.env.example
+
+# Geheimen en privégegevens: nooit in de repo
+!.env.sample
+*.p8
+*.pfx
+*.key
+*.mobileprovision
+*service-account*.json
+*wachtwoord*.txt
+*password*.txt
+*credentials*.txt
+*credentials*.json
+*secrets*.txt
+*-codes.txt
+
+# Systeem-, NAS- en tijdelijke bestanden
+._*
+.smbdelete*
+@eaDir/
+\#recycle/
+Thumbs.db
+*.swp
+*~
+*.log
+*.bak
+*.orig
+
+# Android
+.kotlin/
+google-services.json
+*.apk
+*.aab
+*.hprof
+
+# Python
+__pycache__/
+*.pyc
+.venv/
